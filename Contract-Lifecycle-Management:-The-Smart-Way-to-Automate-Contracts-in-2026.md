@@ -58,7 +58,7 @@ Think of CLM as a control center for your contracts:
 
 Unlike standalone e-signature tools, CLM covers every stage, reducing risk while accelerating execution.
 
-**## How Contract Automation Delivers Immediate Business Impact**
+## **## How Contract Automation Delivers Immediate Business Impact**
 
 1. Faster Revenue Recognition
 
@@ -74,7 +74,7 @@ With all agreements stored in one centralized system, teams can instantly find c
 
 These benefits aren’t incremental—they’re transformative.
 
-****## Why Aeren LPO Is the Right CLM Partner for 2026****
+## ****## Why Aeren LPO Is the Right CLM Partner for 2026****
 
 Many traditional CLM tools were built exclusively for legal teams—complex, expensive, and difficult to adopt company-wide.
 
