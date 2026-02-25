@@ -16,7 +16,7 @@ The shift toward Contract Lifecycle Management (CLM) has transformed contracts f
 
 Every contract follows a predictable journey—but most organizations only focus on the signature.
 
-In reality, contracts move through five interconnected stages:
+**In reality, contracts move through five interconnected stages:**
 
 Create – Drafting contracts using templates or past agreements
 
@@ -38,23 +38,23 @@ The solution isn’t working harder—it’s working smarter.
 
 Think of CLM as a control center for your contracts:
 
-One platform
+* One platform
 
-One source of truth
+* One source of truth
 
-Complete visibility across the lifecycle
+* Complete visibility across the lifecycle
 
-A modern CLM solution enables businesses to:
+* A modern CLM solution enables businesses to:
 
-Draft contracts from pre-approved templates
+* Draft contracts from pre-approved templates
 
-Track negotiations with full version control
+* Track negotiations with full version control
 
-Automate approvals and signatures
+* Automate approvals and signatures
 
-Store contracts securely in a searchable library
+* Store contracts securely in a searchable library
 
-Receive automated alerts for renewals and obligations
+* Receive automated alerts for renewals and obligations
 
 Unlike standalone e-signature tools, CLM covers every stage, reducing risk while accelerating execution.
 
@@ -88,14 +88,14 @@ Create a Compliant Contract in 90 Seconds with Aeren LPO
 
 Aeren LPO enables teams to move from idea to execution in minutes:
 
-Pre-Approved Template Library
-Launch contracts instantly using standardized, compliant templates.
+* Pre-Approved Template Library
+* Launch contracts instantly using standardized, compliant templates.
 
-Clause Library
-Customize agreements using approved legal language—flexibility without risk.
+* Clause Library
+* Customize agreements using approved legal language—flexibility without risk.
 
-Automated Approval Workflows
-Route contracts to the right stakeholders automatically, eliminating delays.
+* Automated Approval Workflows
+* Route contracts to the right stakeholders automatically, eliminating delays.
 
 With these capabilities, teams can build accurate, audit-ready contracts in under 90 seconds—and move seamlessly into approvals and execution.
 
