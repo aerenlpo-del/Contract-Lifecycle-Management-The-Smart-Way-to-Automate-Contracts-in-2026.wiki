@@ -12,7 +12,7 @@ In 2026, this way of working is no longer acceptable.
 
 The shift toward Contract Lifecycle Management (CLM) has transformed contracts from a bottleneck into a business accelerator.
 
-The Contract Lifecycle: Where Manual Processes Break Down
+## **The Contract Lifecycle: Where Manual Processes Break Down**
 
 Every contract follows a predictable journey—but most organizations only focus on the signature.
 
