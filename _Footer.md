@@ -1,0 +1,3 @@
+Aeren LPO is a leading[Legal Process Outsourcing](https://www.aerenlpo.com/) delivering technology-driven legal support to law firms, corporate legal departments, and enterprises worldwide. Our blog content is authored by subject-matter experts with hands-on experience in eDiscovery, Managed Document Review, Legal Research & Writing, Contract Lifecycle Management, Cyber Incident Response, and Litigation Support.
+
+Through our insights, we share practical knowledge, industry trends, and best practices to help legal teams improve efficiency, reduce risk, and stay ahead in a rapidly evolving legal landscape.
